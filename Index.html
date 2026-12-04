@@ -1,0 +1,127 @@
+ 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EZYLEN kids.me | Kids Wholesale Fashion</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;color:#443b39;background:#fffdfb}
+header{padding:18px 6%;display:flex;justify-content:space-between;align-items:center;background:#f9eee9}
+.logo{font-size:25px;font-weight:bold;letter-spacing:1px;color:#795b55}
+nav a{margin-left:18px;text-decoration:none;color:#594744;font-size:14px}
+.hero{padding:65px 7%;background:#f5e7e1;text-align:center}
+.hero h1{font-size:42px;margin:10px}
+.hero p{font-size:17px;line-height:1.6}
+.btn{display:inline-block;background:#795b55;color:white;padding:14px 24px;border-radius:5px;text-decoration:none;margin-top:12px}
+section{padding:45px 6%}
+h2{text-align:center;font-size:27px}
+.intro{text-align:center;color:#887875}
+.filters{text-align:center;margin:25px 0}
+.filters button{padding:10px 16px;border:1px solid #d8c5bd;background:white;border-radius:20px;margin:5px;cursor:pointer}
+.filters button.active{background:#795b55;color:white}
+.products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.product{background:#fff;border:1px solid #eee5e1;padding:10px;border-radius:9px;text-align:center}
+.product img{width:100%;height:230px;object-fit:cover;border-radius:6px}
+.product h3{font-size:17px}
+.product p{font-size:13px;color:#8b7771}
+.product a{color:#795b55;font-weight:bold;text-decoration:none}
+.about{background:#f9eee9;text-align:center;line-height:1.8}
+.contact{text-align:center}
+footer{background:#594744;color:white;padding:25px;text-align:center;line-height:2}
+footer a{color:white;margin:8px}
+@media(max-width:650px){
+nav a{margin-left:8px;font-size:12px}
+.hero h1{font-size:32px}
+.products{grid-template-columns:repeat(2,1fr);gap:10px}
+.product img{height:175px}
+}
+</style>
+</head>
+<body>
+ 
+<header>
+<div class="logo">EZYLEN kids.me</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#collection">Collection</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+ 
+<div class="hero" id="home">
+<p>WELCOME TO EZYLEN KIDS</p>
+<h1>Little Styles, Big Smiles!</h1>
+<p>Beautiful Baby & Kids Clothing<br>Wholesale Collection | 0–3 Years</p>
+<a class="btn" href="#collection">Explore Collection</a>
+</div>
+ 
+<section id="collection">
+<h2>Our Collections</h2>
+<p class="intro">Discover lovely styles for little ones.</p>
+ 
+<div class="filters">
+<button class="active" onclick="filterItems('all',this)">All</button>
+<button onclick="filterItems('girls',this)">Baby Girls</button>
+<button onclick="filterItems('boys',this)">Baby Boys</button>
+<button onclick="filterItems('unisex',this)">Unisex</button>
+</div>
+ 
+<div class="products">
+<div class="product" data-category="girls">
+<img src="https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?w=600" alt="Baby clothing">
+<h3>Baby Girls Collection</h3>
+<p>Wholesale Enquiry</p>
+<a href="mailto:ezylen03kids@gmail.com?subject=Baby%20Girls%20Wholesale%20Enquiry">Enquire Now</a>
+</div>
+ 
+<div class="product" data-category="boys">
+<img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?w=600" alt="Baby clothes">
+<h3>Baby Boys Collection</h3>
+<p>Wholesale Enquiry</p>
+<a href="mailto:ezylen03kids@gmail.com?subject=Baby%20Boys%20Wholesale%20Enquiry">Enquire Now</a>
+</div>
+ 
+<div class="product" data-category="unisex">
+<img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=600" alt="Baby outfit">
+<h3>Baby Essentials</h3>
+<p>Wholesale Enquiry</p>
+<a href="mailto:ezylen03kids@gmail.com?subject=Baby%20Essentials%20Enquiry">Enquire Now</a>
+</div>
+</div>
+</section>
+ 
+<section class="about">
+<h2>About EZYLEN kids.me</h2>
+<p>We bring adorable styles and comfortable clothing for little ones.<br>
+Explore our wholesale kidswear collections for your business.</p>
+<p><b>Wholesale Only | Baby Clothing | 0–3 Years</b></p>
+</section>
+ 
+<section class="contact" id="contact">
+<h2>Interested in Wholesale Orders?</h2>
+<p>Contact us for product details and bulk enquiries.</p>
+<a class="btn" href="mailto:ezylen03kids@gmail.com?subject=Wholesale%20Enquiry">Email Us</a>
+<br><br>
+<a href="https://www.instagram.com/ezylenkids.me/" target="_blank">Follow us on Instagram</a>
+</section>
+ 
+<footer>
+<b>EZYLEN kids.me</b><br>
+Wholesale Baby & Kids Clothing<br>
+Email: ezylen03kids@gmail.com<br>
+© 2026 EZYLEN kids.me
+</footer>
+ 
+<script>
+function filterItems(category,button){
+document.querySelectorAll('.filters button').forEach(b=>b.classList.remove('active'));
+button.classList.add('active');
+document.querySelectorAll('.product').forEach(item=>{
+item.style.display=(category==='all'||item.dataset.category===category)?'block':'none';
+});
+}
+</script>
+</body>
+</html>
